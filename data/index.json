@@ -1,6 +1,6 @@
 {
-  "version": 90,
-  "updatedAt": "2026-11-28",
+  "version": 91,
+  "updatedAt": "2026-11-29",
   "cities": [
     {
       "code": "AIX",
@@ -92,7 +92,7 @@
       "name": "Avignon",
       "count": 41,
       "destroyed": 11,
-      "version": 8,
+      "version": 9,
       "center": {
         "lat": 43.9493,
         "lng": 4.8055
@@ -262,7 +262,7 @@
       "name": "Cap-Ferret",
       "count": 10,
       "destroyed": 4,
-      "version": 7,
+      "version": 8,
       "center": {
         "lat": 44.662923,
         "lng": -1.240386
@@ -1078,7 +1078,7 @@
       "name": "Pau",
       "count": 10,
       "destroyed": 1,
-      "version": 6,
+      "version": 7,
       "center": {
         "lat": 43.2951,
         "lng": -0.3708

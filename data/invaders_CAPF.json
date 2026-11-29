@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-08-13",
+  "version": 8,
+  "updatedAt": "2026-11-29",
   "city": "CAPF",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 10,
@@ -10,14 +10,14 @@
       "city": "CAPF",
       "lat": 44.6929497948,
       "lng": -1.2331749563,
-      "status": "ok",
+      "status": "damaged",
       "points": 40,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/capf_01/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/CAPF/CAPF_01-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/CAPF/CAPF_01-fevrier2018.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/CAPF/CAPF_01-novembre2026.jpg",
       "datePosed": "2017-12-28"
     },
     {
@@ -77,7 +77,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/CAPF/CAPF_05-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/CAPF/CAPF_05-juillet2025.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/CAPF/CAPF_05-novembre2026.jpg",
       "datePosed": "2017-12-30"
     },
     {
@@ -100,14 +100,14 @@
       "city": "CAPF",
       "lat": 44.6525768732,
       "lng": -1.2424313004,
-      "status": "ok",
+      "status": "damaged",
       "points": 30,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/capf_07/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/CAPF/CAPF_07-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/CAPF/CAPF_07-fevrier2018.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/CAPF/CAPF_07-novembre2026.jpg",
       "datePosed": "2017-12-30"
     },
     {
