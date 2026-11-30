@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-11-01",
+  "version": 10,
+  "updatedAt": "2026-11-30",
   "city": "MARS",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 97,
@@ -490,14 +490,14 @@
       "city": "MARS",
       "lat": 43.2953051647,
       "lng": 5.38579855,
-      "status": "ok",
+      "status": "damaged",
       "points": 20,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/mars_33/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MARS/MARS_33-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MARS/MARS_33-aout2020.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MARS/MARS_33-novembre2026.jpg",
       "datePosed": "2020-08-09"
     },
     {
