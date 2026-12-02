@@ -1,6 +1,6 @@
 {
-  "version": 92,
-  "updatedAt": "2026-11-30",
+  "version": 93,
+  "updatedAt": "2026-12-02",
   "cities": [
     {
       "code": "AIX",
@@ -619,7 +619,7 @@
       "name": "Cologne",
       "count": 27,
       "destroyed": 4,
-      "version": 7,
+      "version": 8,
       "center": {
         "lat": 50.9333,
         "lng": 6.95
@@ -1060,8 +1060,8 @@
       "code": "PA",
       "name": "Paris",
       "count": 1598,
-      "destroyed": 254,
-      "version": 55,
+      "destroyed": 253,
+      "version": 56,
       "center": {
         "lat": 48.8566,
         "lng": 2.3522
@@ -1128,8 +1128,8 @@
       "code": "PRT",
       "name": "Perth",
       "count": 26,
-      "destroyed": 5,
-      "version": 13,
+      "destroyed": 4,
+      "version": 14,
       "center": {
         "lat": -31.964,
         "lng": 115.83

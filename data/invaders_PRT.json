@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-11-24",
+  "version": 14,
+  "updatedAt": "2026-12-02",
   "city": "PRT",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 26,
@@ -291,7 +291,7 @@
       "city": "PRT",
       "lat": -31.9543782704,
       "lng": 115.8550283214,
-      "status": "destroyed",
+      "status": "ok",
       "points": 10,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/prt_20/",
