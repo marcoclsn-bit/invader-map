@@ -1,9 +1,23 @@
 {
-  "version": 91,
-  "updatedAt": "2026-11-30",
+  "version": 92,
+  "updatedAt": "2026-12-05",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "source": "invader-spotter.art",
   "events": [
+    {
+      "type": "updated",
+      "id": "PA_339",
+      "city": "PA",
+      "date": "2026-12-04",
+      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0339-grosplan.png"
+    },
+    {
+      "type": "damaged",
+      "id": "MUN_04",
+      "city": "MUN",
+      "date": "2026-12-04",
+      "photoUrl": "https://www.invader-spotter.art/grosplan/MUN/MUN_04-grosplan.png"
+    },
     {
       "type": "added",
       "id": "BDA_47",
@@ -1108,202 +1122,6 @@
       "city": "PA",
       "date": "2026-10-01",
       "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_1103-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "STK_13",
-      "city": "STK",
-      "date": "2026-09-30",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_13-grosplan.png"
-    },
-    {
-      "type": "updated",
-      "id": "MAN_08",
-      "city": "MAN",
-      "date": "2026-09-28",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/MAN/MAN_08-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "RTD_14",
-      "city": "RTD",
-      "date": "2026-09-28",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/RTD/RTD_14-grosplan.png"
-    },
-    {
-      "type": "reactivated",
-      "id": "PA_207",
-      "city": "PA",
-      "date": "2026-09-27",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0207-grosplan.png"
-    },
-    {
-      "type": "reactivated",
-      "id": "PA_267",
-      "city": "PA",
-      "date": "2026-09-27",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0267-grosplan.png"
-    },
-    {
-      "type": "reactivated",
-      "id": "PA_692",
-      "city": "PA",
-      "date": "2026-09-27",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0692-grosplan.png"
-    },
-    {
-      "type": "updated",
-      "id": "PA_1324",
-      "city": "PA",
-      "date": "2026-09-26",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_1324-grosplan.png"
-    },
-    {
-      "type": "updated",
-      "id": "AMS_02",
-      "city": "AMS",
-      "date": "2026-09-24",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/AMS/AMS_02-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "PA_516",
-      "city": "PA",
-      "date": "2026-09-23",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0516-grosplan.png"
-    },
-    {
-      "type": "damaged",
-      "id": "PA_262",
-      "city": "PA",
-      "date": "2026-09-20",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0262-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "PA_1598",
-      "city": "PA",
-      "date": "2026-09-18",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_1598-grosplan.png"
-    },
-    {
-      "type": "updated",
-      "id": "BRN_21",
-      "city": "BRN",
-      "date": "2026-09-18",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/BRN/BRN_21-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "BRL_09",
-      "city": "BRL",
-      "date": "2026-09-18",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/BRL/BRL_09-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "STK_13",
-      "city": "STK",
-      "date": "2026-09-15",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_13-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "NY_173",
-      "city": "NY",
-      "date": "2026-09-13",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/NY/NY_173-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_11",
-      "city": "STK",
-      "date": "2026-09-12",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_11-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_12",
-      "city": "STK",
-      "date": "2026-09-12",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_12-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_15",
-      "city": "STK",
-      "date": "2026-09-12",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_15-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_01",
-      "city": "STK",
-      "date": "2026-09-11",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_01-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_02",
-      "city": "STK",
-      "date": "2026-09-11",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_02-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_03",
-      "city": "STK",
-      "date": "2026-09-11",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_03-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_04",
-      "city": "STK",
-      "date": "2026-09-11",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_04-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_05",
-      "city": "STK",
-      "date": "2026-09-11",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_05-grosplan.png"
-    },
-    {
-      "type": "added",
-      "id": "STK_06",
-      "city": "STK",
-      "date": "2026-09-11",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/STK/STK_06-grosplan.png"
-    },
-    {
-      "type": "updated",
-      "id": "PA_845",
-      "city": "PA",
-      "date": "2026-09-10",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0845-grosplan.png"
-    },
-    {
-      "type": "destroyed",
-      "id": "PA_1288",
-      "city": "PA",
-      "date": "2026-09-06",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_1288-grosplan.png"
-    },
-    {
-      "type": "reactivated",
-      "id": "PA_1346",
-      "city": "PA",
-      "date": "2026-09-01",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_1346-grosplan.png"
-    },
-    {
-      "type": "damaged",
-      "id": "BAB_13",
-      "city": "BAB",
-      "date": "2026-09-01",
-      "photoUrl": "https://www.invader-spotter.art/grosplan/BAB/BAB_13-grosplan.png"
     }
   ]
 }
