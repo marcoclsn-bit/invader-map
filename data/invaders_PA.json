@@ -1,6 +1,6 @@
 {
-  "version": 58,
-  "updatedAt": "2026-12-07",
+  "version": 59,
+  "updatedAt": "2026-12-08",
   "city": "PA",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 1528,
@@ -18465,7 +18465,7 @@
       "city": "PA",
       "lat": 48.791708843,
       "lng": 2.8692903476,
-      "status": "ok",
+      "status": "destroyed",
       "points": 30,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/pa_1234/",
