@@ -1,6 +1,6 @@
 {
-  "version": 98,
-  "updatedAt": "2026-12-12",
+  "version": 99,
+  "updatedAt": "2026-12-13",
   "cities": [
     {
       "code": "AIX",
@@ -1231,7 +1231,7 @@
       "name": "Rome",
       "count": 75,
       "destroyed": 17,
-      "version": 10,
+      "version": 11,
       "center": {
         "lat": 41.9028,
         "lng": 12.4964
