@@ -1,6 +1,6 @@
 {
-  "version": 99,
-  "updatedAt": "2026-12-13",
+  "version": 100,
+  "updatedAt": "2026-12-15",
   "cities": [
     {
       "code": "AIX",
@@ -24,7 +24,7 @@
       "name": "Amiens",
       "count": 16,
       "destroyed": 0,
-      "version": 5,
+      "version": 6,
       "center": {
         "lat": 49.8942,
         "lng": 2.2957
@@ -942,7 +942,7 @@
       "name": "Munich",
       "count": 18,
       "destroyed": 1,
-      "version": 8,
+      "version": 9,
       "center": {
         "lat": 48.1351,
         "lng": 11.582

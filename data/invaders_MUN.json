@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-05",
+  "version": 9,
+  "updatedAt": "2026-12-15",
   "city": "MUN",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 18,
@@ -140,14 +140,14 @@
       "city": "MUN",
       "lat": 48.1311776447,
       "lng": 11.5664031016,
-      "status": "ok",
+      "status": "hidden",
       "points": 50,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/mun_10/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MUN/MUN_10-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MUN/MUN_10-aout2026.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MUN/MUN_10-octobre2026.jpg",
       "datePosed": "2023-04-09"
     },
     {
