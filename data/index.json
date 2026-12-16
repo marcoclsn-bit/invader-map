@@ -1,6 +1,6 @@
 {
-  "version": 100,
-  "updatedAt": "2026-12-15",
+  "version": 101,
+  "updatedAt": "2026-12-16",
   "cities": [
     {
       "code": "AIX",
@@ -500,7 +500,7 @@
       "name": "Genève",
       "count": 33,
       "destroyed": 3,
-      "version": 8,
+      "version": 9,
       "center": {
         "lat": 46.2044,
         "lng": 6.1432
