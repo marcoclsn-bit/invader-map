@@ -1,5 +1,5 @@
 {
-  "version": 101,
+  "version": 102,
   "updatedAt": "2026-12-16",
   "cities": [
     {
@@ -1060,8 +1060,8 @@
       "code": "PA",
       "name": "Paris",
       "count": 1598,
-      "destroyed": 254,
-      "version": 59,
+      "destroyed": 255,
+      "version": 60,
       "center": {
         "lat": 48.8566,
         "lng": 2.3522
