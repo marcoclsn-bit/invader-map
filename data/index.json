@@ -1,6 +1,6 @@
 {
-  "version": 102,
-  "updatedAt": "2026-12-16",
+  "version": 103,
+  "updatedAt": "2026-12-17",
   "cities": [
     {
       "code": "AIX",
@@ -194,7 +194,7 @@
       "name": "Berne",
       "count": 29,
       "destroyed": 10,
-      "version": 9,
+      "version": 10,
       "center": {
         "lat": 46.9481,
         "lng": 7.4474
@@ -1061,7 +1061,7 @@
       "name": "Paris",
       "count": 1598,
       "destroyed": 255,
-      "version": 60,
+      "version": 61,
       "center": {
         "lat": 48.8566,
         "lng": 2.3522
