@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-16",
+  "version": 10,
+  "updatedAt": "2026-12-21",
   "city": "GNV",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 33,
@@ -10,14 +10,14 @@
       "city": "GNV",
       "lat": 46.2039835668,
       "lng": 6.1364370061,
-      "status": "ok",
+      "status": "destroyed",
       "points": 10,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/gnv_01/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/GNV/GNV_01-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/GNV/GNV_01-avril2026.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/GNV/GNV_01-decembre2026.jpg",
       "datePosed": "2000-09-18"
     },
     {
@@ -121,7 +121,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/GNV/GNV_08-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/GNV/GNV_08-juillet2026.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/GNV/GNV_08-decembre2026.jpg",
       "datePosed": "2000-09-19"
     },
     {
