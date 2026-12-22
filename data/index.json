@@ -1,6 +1,6 @@
 {
-  "version": 104,
-  "updatedAt": "2026-12-21",
+  "version": 105,
+  "updatedAt": "2026-12-22",
   "cities": [
     {
       "code": "AIX",
@@ -891,7 +891,7 @@
       "name": "Montpellier",
       "count": 38,
       "destroyed": 1,
-      "version": 7,
+      "version": 8,
       "center": {
         "lat": 43.6117,
         "lng": 3.8777
@@ -993,7 +993,7 @@
       "name": "Nîmes",
       "count": 5,
       "destroyed": 0,
-      "version": 6,
+      "version": 7,
       "center": {
         "lat": 43.8367,
         "lng": 4.3601

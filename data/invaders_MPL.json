@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-08-13",
+  "version": 8,
+  "updatedAt": "2026-12-22",
   "city": "MPL",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 37,
@@ -257,7 +257,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MPL/MPL_19-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MPL/MPL_19-septembre2019.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MPL/MPL_19-decembre2026.jpg",
       "datePosed": "1999-08-05"
     },
     {
