@@ -1,6 +1,6 @@
 {
-  "version": 105,
-  "updatedAt": "2026-12-22",
+  "version": 106,
+  "updatedAt": "2026-12-23",
   "cities": [
     {
       "code": "AIX",
@@ -686,8 +686,8 @@
       "code": "LDN",
       "name": "London",
       "count": 193,
-      "destroyed": 69,
-      "version": 11,
+      "destroyed": 70,
+      "version": 12,
       "center": {
         "lat": 51.5074,
         "lng": -0.1278

@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-11-11",
+  "version": 12,
+  "updatedAt": "2026-12-23",
   "city": "LDN",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 162,
@@ -780,14 +780,14 @@
       "city": "LDN",
       "lat": 51.5138486472,
       "lng": -0.2035155695,
-      "status": "damaged",
+      "status": "destroyed",
       "points": 10,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/ldn_53/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/LDN/LDN_053-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/LDN/LDN_053-mai2025.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/LDN/LDN_053-decembre2026.jpg",
       "datePosed": "2003-05-03"
     },
     {
@@ -2596,7 +2596,7 @@
       "statusFromPnote": true,
       "pointsSource": "invader-spotter",
       "photoUrl": "https://www.invader-spotter.art/grosplan/LDN/LDN_175-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/LDN/LDN_175-mai2026.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/LDN/LDN_175-decembre2026.jpg",
       "datePosed": "2025-12-08"
     },
     {
