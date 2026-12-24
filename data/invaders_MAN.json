@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-09-29",
+  "version": 8,
+  "updatedAt": "2026-12-24",
   "city": "MAN",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 47,
@@ -69,14 +69,14 @@
       "city": "MAN",
       "lat": 53.473925289,
       "lng": -2.2402671381,
-      "status": "ok",
+      "status": "damaged",
       "points": 20,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/man_05/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MAN/MAN_05-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_05-mai2017.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_05-juin2025.jpg",
       "datePosed": "2004-06-21"
     },
     {
@@ -151,7 +151,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MAN/MAN_10-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_10-mars2022.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_10-mai2017.jpg",
       "datePosed": "2004-06-22"
     },
     {
@@ -189,14 +189,14 @@
       "city": "MAN",
       "lat": 53.4824680627,
       "lng": -2.2366190289,
-      "status": "ok",
+      "status": "damaged",
       "points": 20,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/man_13/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MAN/MAN_13-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_13-mai2017.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_13-juin2025.jpg",
       "datePosed": "2004-06-23"
     },
     {
@@ -388,7 +388,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MAN/MAN_26-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_26-mai2017.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_26-juin2025.jpg",
       "datePosed": "2004-06-25"
     },
     {
@@ -433,7 +433,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/MAN/MAN_29-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_29-mars2022.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/MAN/MAN_29-juin2025.jpg",
       "datePosed": "2004-06-25"
     },
     {
