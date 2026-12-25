@@ -1,6 +1,6 @@
 {
-  "version": 107,
-  "updatedAt": "2026-12-24",
+  "version": 108,
+  "updatedAt": "2026-12-25",
   "cities": [
     {
       "code": "AIX",
@@ -772,7 +772,7 @@
       "name": "Manchester",
       "count": 47,
       "destroyed": 11,
-      "version": 8,
+      "version": 9,
       "center": {
         "lat": 53.4808,
         "lng": -2.2426
