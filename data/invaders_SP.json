@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-08-13",
+  "version": 8,
+  "updatedAt": "2026-12-28",
   "city": "SP",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 52,
@@ -363,6 +363,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/SP/SP_25-grosplan.png",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/SP/SP_25-mars2025.jpg",
       "datePosed": "2011-07-26"
     },
     {
@@ -420,6 +421,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/SP/SP_29-grosplan.png",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/SP/SP_29-mars2025.jpg",
       "datePosed": "2011-07-28"
     },
     {
@@ -507,6 +509,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/SP/SP_35-grosplan.png",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/SP/SP_35-mars2025.jpg",
       "datePosed": "2011-07-29"
     },
     {
@@ -649,6 +652,7 @@
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/SP/SP_45-grosplan.png",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/SP/SP_45-mars2025.jpg",
       "datePosed": "2011-08-01"
     },
     {

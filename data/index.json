@@ -1,6 +1,6 @@
 {
-  "version": 109,
-  "updatedAt": "2026-12-27",
+  "version": 110,
+  "updatedAt": "2026-12-28",
   "cities": [
     {
       "code": "AIX",
@@ -1299,7 +1299,7 @@
       "name": "São Paulo",
       "count": 52,
       "destroyed": 36,
-      "version": 7,
+      "version": 8,
       "center": {
         "lat": -23.55,
         "lng": -46.633
