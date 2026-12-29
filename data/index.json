@@ -1,6 +1,6 @@
 {
-  "version": 110,
-  "updatedAt": "2026-12-28",
+  "version": 111,
+  "updatedAt": "2026-12-29",
   "cities": [
     {
       "code": "AIX",
@@ -1061,7 +1061,7 @@
       "name": "Paris",
       "count": 1598,
       "destroyed": 257,
-      "version": 63,
+      "version": 64,
       "center": {
         "lat": 48.8566,
         "lng": 2.3522

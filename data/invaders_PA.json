@@ -1,6 +1,6 @@
 {
-  "version": 63,
-  "updatedAt": "2026-12-27",
+  "version": 64,
+  "updatedAt": "2026-12-29",
   "city": "PA",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 1528,
@@ -8848,14 +8848,14 @@
       "city": "PA",
       "lat": 48.8490987185,
       "lng": 2.3341624413,
-      "status": "ok",
+      "status": "hidden",
       "points": 20,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/pa_592/",
       "source": "goguelnikov",
       "statusFromPnote": true,
       "photoUrl": "https://www.invader-spotter.art/grosplan/PA/PA_0592-grosplan.png",
-      "photoWideUrl": "https://www.invader-spotter.art/photos/PA/PA_0592-septembre2017.jpg",
+      "photoWideUrl": "https://www.invader-spotter.art/photos/PA/PA_0592-decembre2026.jpg",
       "datePosed": "2005-05-20"
     },
     {
