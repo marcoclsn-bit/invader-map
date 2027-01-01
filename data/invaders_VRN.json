@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-11-30",
+  "version": 8,
+  "updatedAt": "2027-01-01",
   "city": "VRN",
   "attribution": "Données issues de goguelnikov/SpaceInvaders (communauté Space Invader hunters, licence ODbL) et pnote.eu (statuts à jour + identifiants supplémentaires, avec autorisation de l'auteur). Certaines coordonnées dérivées d'OpenStreetMap, licence ODbL.",
   "_baseCount": 12,
@@ -25,7 +25,7 @@
       "city": "VRN",
       "lat": 25.3042001086,
       "lng": 83.0075128247,
-      "status": "ok",
+      "status": "damaged",
       "points": 30,
       "hint": "",
       "instagramUrl": "https://www.instagram.com/explore/tags/vrn_03/",

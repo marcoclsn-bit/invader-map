@@ -1,6 +1,6 @@
 {
-  "version": 112,
-  "updatedAt": "2026-12-31",
+  "version": 113,
+  "updatedAt": "2027-01-01",
   "cities": [
     {
       "code": "AIX",
@@ -1060,8 +1060,8 @@
       "code": "PA",
       "name": "Paris",
       "count": 1598,
-      "destroyed": 258,
-      "version": 65,
+      "destroyed": 257,
+      "version": 66,
       "center": {
         "lat": 48.8566,
         "lng": 2.3522
@@ -1384,7 +1384,7 @@
       "name": "Varanasi",
       "count": 12,
       "destroyed": 2,
-      "version": 7,
+      "version": 8,
       "center": {
         "lat": 25.301,
         "lng": 83.008
